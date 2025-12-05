@@ -1,0 +1,27 @@
+{
+  "name": "kalkulatorlaser",
+  "version": "1.0.0",
+  "description": "A web application for calculating the price of metal plates based on user input.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "keywords": [
+    "calculator",
+    "metal",
+    "price",
+    "web"
+  ],
+  "author": "Taufik",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {},
+  "homepage": "https://github.com/Taufik108/kalkulatorlaser#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Taufik108/kalkulatorlaser.git"
+  }
+}

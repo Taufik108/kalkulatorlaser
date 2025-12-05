@@ -1,0 +1,36 @@
+/* 
+This file contains the CSS styles for the application, providing styling for the layout, form elements, and responsive design using Tailwind CSS.
+*/
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+input, select {
+    transition: border-color 0.2s ease-in-out;
+}
+
+input:focus, select:focus {
+    border-color: #1e40af; /* primary-blue */
+    outline: none;
+}
+
+.bg-primary-blue {
+    background-color: #1e40af; /* primary-blue */
+}
+
+.text-primary-blue {
+    color: #1e40af; /* primary-blue */
+}
+
+.text-secondary-gray {
+    color: #f3f4f6; /* secondary-gray */
+}
